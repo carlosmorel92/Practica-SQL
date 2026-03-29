@@ -1,0 +1,5 @@
+Notas del proyecto:
+
+- Estoy aprendiendo Git.
+- Estoy practicando SQL.
+- Este es mi primer ejercicio de consultas SELECT.
